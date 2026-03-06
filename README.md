@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Alexius-Mitchell 👋
 
-<!--
-**alexius55/alexius55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Cyber Security student at Manchester Metropolitan University
+💻 BSc Software Engineering (Second Class Upper) – Babcock University
+🔐 Interested in Cyber Security, Fraud Detection, and Risk & Compliance
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a cybersecurity postgraduate student with a background in software engineering and machine learning. My interests include financial fraud detection, cybersecurity risk management, and data-driven security solutions.
+
+Projects
+
+AI Fraud Detection System
+Machine learning model for detecting fraudulent financial transactions using the UCI Credit Card dataset.
+🔗 https://github.com/alexius55/ai-fraud-detection-system
+
+Skills
+
+Python • Machine Learning • Data Analysis • Cyber Security Fundamentals • Risk Assessment • Network Security
+
+Currently Learning
+
+CompTIA Security+
+
+Security frameworks (ISO 27001, NIST)
+
+Contact
+
+LinkedIn: www.linkedin.com/in/alexiusohiani
